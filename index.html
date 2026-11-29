@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flatline – Learn the Front Lever</title>
+<meta name="description" content="A step-by-step guide to the front lever: progressions, form cues, a hold timer and an 8-week plan.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ECEBE6;--ink:#17202A;--mute:#5B6670;--line:#C9C8C0;--accent:#1F5EFF;--panel:#F7F6F2;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#141B23;--ink:#ECEBE6;--mute:#9AA6B2;--line:#2C3743;--accent:#6C9BFF;--panel:#1B242E;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Serif 4",Georgia,serif}
+h1,h2,h3,button,nav,.tag{font-family:"Archivo","Arial Narrow",Arial,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font:800 22px "Archivo",sans-serif;font-stretch:110%;text-decoration:none}
+.brand img{width:36px;height:36px}
+nav a{margin-left:18px;text-decoration:none;font-weight:600;font-size:15px;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+.hero{padding:40px 0 20px}
+h1{font-size:clamp(44px,9vw,92px);line-height:.95;margin:0 0 20px;font-weight:900;font-stretch:115%;letter-spacing:-.02em}
+.hero p{max-width:34em;color:var(--mute);margin:0 0 24px}
+.rail{position:relative;height:120px;margin:10px 0 0}
+.rail svg{width:100%;height:100%}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,5vw,40px);margin:0 0 6px;font-weight:800;font-stretch:108%;letter-spacing:-.01em}
+.lede{color:var(--mute);margin:0 0 24px;max-width:36em}
+.btn{background:var(--ink);color:var(--bg);border:0;padding:12px 22px;font-weight:700;font-size:16px;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.steps button{background:transparent;color:var(--ink);border:2px solid var(--line);border-radius:8px;padding:9px 14px;font-weight:700;font-size:15px;cursor:pointer}
+.steps button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lesson{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
+@media(max-width:760px){.lesson{grid-template-columns:1fr}nav a:not(:last-child){display:none}}
+.fig{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.fig svg{width:100%;height:auto;display:block}
+.tag{display:inline-block;font-size:14px;font-weight:700;color:var(--accent);margin-bottom:6px}
+h3{margin:0 0 6px;font-size:28px;font-weight:800;font-stretch:105%}
+ul.cues{padding-left:20px;margin:12px 0}
+ul.cues li{margin:6px 0}
+.goal{background:var(--panel);border-left:4px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin-top:14px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.grid h3{font-size:21px}
+.grid p{margin:0;color:var(--mute);font-size:17px}
+.timer{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+.clock{font:800 clamp(64px,14vw,120px)/1 "Archivo",sans-serif;font-stretch:110%;font-variant-numeric:tabular-nums;min-width:3.2ch}
+.timer .col{display:flex;flex-direction:column;gap:10px}
+.log{margin-top:20px;font-size:16px;color:var(--mute)}
+.log b{color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Archivo",sans-serif;font-weight:700}
+.scroll{overflow-x:auto}
+footer{padding:36px 0 60px;color:var(--mute);font-size:15px;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:no-preference){.rail .body{animation:lift 1.1s .2s cubic-bezier(.2,.8,.2,1) both}}
+@keyframes lift{from{transform:rotate(-70deg)}to{transform:rotate(0)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="#top"><img src="logo.svg" alt="">Flatline</a>
+  <nav aria-label="Sections"><a href="#progress">Progressions</a><a href="#prep">Prep</a><a href="#hold">Timer</a><a href="#plan">Plan</a></nav>
+</header>
+
+<main id="top">
+<div class="hero">
+  <h1>Hang flat.<br>Hold it.</h1>
+  <p>The front lever is a straight body held horizontal under a bar, facing up. Flatline walks you from your first tuck to a full lever, one progression at a time.</p>
+  <a class="btn" href="#progress">Start with the tuck</a> <a class="btn alt" href="#plan">See the 8-week plan</a>
+  <div class="rail" aria-hidden="true">
+    <svg viewBox="0 0 900 120" preserveAspectRatio="xMinYMid meet">
+      <rect x="20" y="14" width="90" height="10" rx="5" fill="currentColor"/>
+      <line x1="65" y1="19" x2="65" y2="60" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>
+      <g class="body" style="transform-origin:65px 62px">
+        <line x1="65" y1="62" x2="560" y2="62" stroke="var(--accent)" stroke-width="14" stroke-linecap="round"/>
+        <circle cx="38" cy="62" r="15" fill="currentColor"/>
+      </g>
+      <line x1="20" y1="100" x2="880" y2="100" stroke="var(--line)" stroke-width="2" stroke-dasharray="3 10"/>
+    </svg>
+  </div>
+</div>
+
+<section id="progress">
+  <h2>Progressions</h2>
+  <p class="lede">Move on when you can hold the current step cleanly for the target time. Pick a step to see the body position and cues.</p>
+  <div class="steps" role="tablist" id="tabs"></div>
+  <div class="lesson" role="tabpanel" aria-live="polite">
+    <div class="fig"><svg id="fig" viewBox="0 0 340 190" role="img" aria-label="Body position diagram"></svg></div>
+    <div id="info"></div>
+  </div>
+</section>
+
+<section id="prep">
+  <h2>Before you start</h2>
+  <p class="lede">The lever is mostly lats, core and straight arms. Build these first and the progressions go faster.</p>
+  <div class="grid">
+    <div><h3>Strict pull-ups</h3><p>8–10 clean reps. Your lats drive the whole lever.</p></div>
+    <div><h3>Hollow body hold</h3><p>45 seconds with lower back pressed to the floor. This is the lever's body line.</p></div>
+    <div><h3>Dead hang</h3><p>45–60 seconds. Elbows, shoulders and grip need time to adapt.</p></div>
+    <div><h3>Skin the cat or German hang</h3><p>Comfort inverted with straight arms protects your shoulders.</p></div>
+  </div>
+</section>
+
+<section id="form">
+  <h2>Common mistakes</h2>
+  <div class="grid">
+    <div><h3>Bent arms</h3><p>Lock your elbows. Bending turns it into a row and stalls progress.</p></div>
+    <div><h3>Hips sagging or piking</h3><p>Squeeze glutes, tuck the pelvis and keep ribs down so shoulders, hips and feet line up.</p></div>
+    <div><h3>Shoulders relaxed</h3><p>Push the bar down and pull the shoulder blades toward your hips, away from your ears.</p></div>
+    <div><h3>Skipping rest</h3><p>Rest 2–3 minutes between sets. Tendons recover slower than muscles.</p></div>
+  </div>
+</section>
+
+<section id="hold">
+  <h2>Hold timer</h2>
+  <p class="lede">Pick your progression, hold, then save the time. Sessions are stored in this browser only.</p>
+  <div class="timer">
+    <div class="clock" id="clock" role="timer" aria-live="off">0.0</div>
+    <div class="col">
+      <label for="stepSel" style="font:600 15px Archivo,sans-serif">Progression</label>
+      <select id="stepSel" style="padding:10px;border-radius:8px;border:2px solid var(--line);background:var(--panel);color:var(--ink);font-size:16px"></select>
+      <div><button class="btn" id="go">Start</button> <button class="btn alt" id="save" disabled>Save hold</button></div>
+    </div>
+  </div>
+  <div class="log" id="log"></div>
+</section>
+
+<section id="plan">
+  <h2>8-week plan</h2>
+  <p class="lede">Three sessions a week with a rest day between. Warm up shoulders, wrists and lats first. Stop sets while your form is still clean.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Weeks</th><th>Main work</th><th>Extra</th></tr></thead>
+    <tbody>
+      <tr><td>1–2</td><td>Tuck lever, 5 × 8–10 s</td><td>Hollow hold 3 × 30 s, dead hang 3 × 30 s</td></tr>
+      <tr><td>3–4</td><td>Advanced tuck, 5 × 6–8 s</td><td>Tuck lever raises 3 × 5, pull-ups 3 × 8</td></tr>
+      <tr><td>5–6</td><td>One-leg lever, 5 × 5 s each side</td><td>Negatives from inverted hang 3 × 3, rows 3 × 8</td></tr>
+      <tr><td>7–8</td><td>Straddle lever, 5 × 4–6 s</td><td>Full lever negatives 3 × 3 slow reps</td></tr>
+    </tbody>
+  </table></div>
+  <p class="goal">Pain in your elbows or biceps tendon means stop and rest. Fewer, cleaner sets beat more sloppy ones. This is general training information, not medical advice.</p>
+</section>
+</main>
+
+<footer>Flatline · Free and open source · Built for calisthenics athletes</footer>
+</div>
+
+<script>
+const S=[
+ {n:"Tuck",t:"Level 1",d:"Knees to chest, back rounded slightly, hips about shoulder height.",g:"Goal: 5 × 10 s",c:["Hang with straight arms and shoulders pulled down","Pull knees tight to chest","Lift hips until they sit level with shoulders","Keep your head neutral and eyes forward"],p:{h:[150,112],k:[128,140],f:[160,152]}},
+ {n:"Advanced tuck",t:"Level 2",d:"Back flat and horizontal, hips open, knees bent at 90°.",g:"Goal: 5 × 8 s",c:["Flatten the back before opening the hips","Thighs level with the torso, shins hang down","Press the bar down hard","Squeeze glutes to stop hips from dropping"],p:{h:[165,110],k:[215,110],f:[215,142]}},
+ {n:"One leg",t:"Level 3",d:"One leg stays tucked, the other extends fully straight.",g:"Goal: 5 × 6 s each leg",c:["Extend the leg slowly without letting hips sag","Keep the bent knee close to your chest","Alternate legs each set","Toes pointed, quads tight"],p:{h:[165,110],k:[210,110],f:[210,142],h2:[300,110]}},
+ {n:"Straddle",t:"Level 4",d:"Both legs straight and apart. Wider legs make it easier.",g:"Goal: 5 × 6 s",c:["Start with legs wide, then bring them closer over time","Hips stay level with shoulders","Straight arms, depressed shoulders","Breathe, don't brace for a held breath"],p:{h:[170,110],f:[300,110],f2:[290,126]}},
+ {n:"Full lever",t:"Level 5",d:"Whole body straight and horizontal, legs together.",g:"Goal: 3 × 5–10 s",c:["One straight line from shoulders to toes","Glutes, quads and abs fully tight","Posterior pelvic tilt, ribs down","Finish sets the moment the line breaks"],p:{h:[170,110],f:[310,110]}}
+];
+const NS="http://www.w3.org/2000/svg",S0=[70,110];
+function el(n,a){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);return e}
+function pts(a){return a.map(p=>p.join(",")).join(" ")}
+function draw(i){
+  const f=document.getElementById("fig");f.innerHTML="";
+  const p=S[i].p,line=(pl,c,w,o)=>f.appendChild(el("polyline",{points:pts(pl),fill:"none",stroke:c,"stroke-width":w,"stroke-linecap":"round","stroke-linejoin":"round",opacity:o||1}));
+  f.appendChild(el("rect",{x:35,y:22,width:70,height:8,rx:4,fill:"currentColor"}));
+  line([[70,26],S0],"currentColor",9);
+  f.appendChild(el("line",{x1:20,y1:176,x2:320,y2:176,stroke:"var(--line)","stroke-width":2,"stroke-dasharray":"3 8"}));
+  f.appendChild(el("line",{x1:S0[0],y1:110,x2:325,y2:110,stroke:"var(--accent)","stroke-width":1,"stroke-dasharray":"4 5",opacity:.5}));
+  if(p.f2&&!p.k) line([p.h,p.f2],"var(--accent)",9,.45);
+  if(p.h2) line([p.h,p.h2],"var(--accent)",9);
+  if(p.k) line([S0,p.h,p.k,p.f],"var(--accent)",11);
+  else line([S0,p.h,p.f],"var(--accent)",11);
+  f.appendChild(el("circle",{cx:46,cy:110,r:14,fill:"currentColor"}));
+}
+function show(i){
+  document.querySelectorAll("#tabs button").forEach((b,j)=>b.setAttribute("aria-selected",j===i));
+  const s=S[i];
+  document.getElementById("info").innerHTML=`<span class="tag">${s.t}</span><h3>${s.n}</h3><p style="margin:0 0 6px">${s.d}</p><ul class="cues">${s.c.map(c=>`<li>${c}</li>`).join("")}</ul><div class="goal">${s.g}</div>`;
+  draw(i);
+}
+const tabs=document.getElementById("tabs"),sel=document.getElementById("stepSel");
+S.forEach((s,i)=>{
+  const b=document.createElement("button");b.textContent=s.n;b.setAttribute("role","tab");b.onclick=()=>show(i);tabs.appendChild(b);
+  const o=document.createElement("option");o.value=i;o.textContent=s.n;sel.appendChild(o);
+});
+show(0);
+
+let t0=0,raf=0,cur=0;const clock=document.getElementById("clock"),go=document.getElementById("go"),save=document.getElementById("save");
+function tick(){cur=(performance.now()-t0)/1000;clock.textContent=cur.toFixed(1);raf=requestAnimationFrame(tick)}
+go.onclick=()=>{
+  if(raf){cancelAnimationFrame(raf);raf=0;go.textContent="Start";save.disabled=cur<1;}
+  else{t0=performance.now();cur=0;save.disabled=true;go.textContent="Stop";tick()}
+};
+function load(){try{return JSON.parse(localStorage.getItem("flatline")||"[]")}catch(e){return[]}}
+function store(a){try{localStorage.setItem("flatline",JSON.stringify(a))}catch(e){}}
+function render(){
+  const a=load(),L=document.getElementById("log");
+  if(!a.length){L.textContent="No holds saved yet. Time your first set above.";return}
+  const best={};a.forEach(r=>{best[r.s]=Math.max(best[r.s]||0,r.t)});
+  L.innerHTML="Best holds: "+Object.keys(best).map(k=>`<b>${S[k].n}</b> ${best[k].toFixed(1)} s`).join(", ")+`. Total saved: ${a.length}.`;
+}
+save.onclick=()=>{const a=load();a.push({s:+sel.value,t:cur,d:Date.now()});store(a);save.disabled=true;clock.textContent="0.0";render()};
+render();
+</script>
+</body>
+</html>
